@@ -1,0 +1,127 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #e8f5f4, #dcebea);
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.login-cards-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+}
+
+.login-card {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.login-logo {
+  font-size: 48px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.login-card h1 {
+  text-align: center;
+  color: #176b70;
+  font-size: 28px;
+  line-height: 1.4;
+  margin: 10px 0 8px;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #82919a;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0 0 30px;
+  display: block;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card label {
+  margin: 12px 0 8px;
+  font-weight: bold;
+  color: #344b55;
+}
+
+.login-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #d5e0e3;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.login-card input:focus {
+  border-color: #176b70;
+}
+
+.login-card form > button {
+  margin-top: 25px;
+  padding: 14px;
+  background: #176b70;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-card button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-error {
+  color: #d32f2f;
+  margin-top: 12px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 25px;
+  color: #89969e;
+  font-size: 13px;
+}
+
+/* Doctor Password Show/Hide */
+.doctor-password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.doctor-password-wrapper input {
+  padding-right: 48px;
+}
+
+.doctor-password-toggle {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  padding: 4px;
+}

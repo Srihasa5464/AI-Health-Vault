@@ -1,0 +1,72 @@
+.health-trends {
+  background: white;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.trend-heading h2 {
+  margin-bottom: 8px;
+}
+
+.trend-heading p {
+  color: #666;
+}
+
+.trend-selector {
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.trend-selector label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.trend-selector select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.trend-chart {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  margin-top: 20px;
+}
+
+.trend-summary {
+  background: #f1f8f8;
+  padding: 18px;
+  margin-top: 25px;
+  border-radius: 8px;
+}
+
+.trend-summary h3 {
+  margin-bottom: 12px;
+}
+
+.trend-summary p {
+  line-height: 1.8;
+}
+
+.trend-message {
+  padding: 20px;
+  color: #666;
+}
+
+.trend-error {
+  color: red;
+  padding: 15px;
+}
+
+.trend-note {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #777;
+}
